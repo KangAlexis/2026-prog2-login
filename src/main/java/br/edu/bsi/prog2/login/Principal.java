@@ -28,20 +28,10 @@ public class Principal extends javax.swing.JFrame {
         this.usuario = usuario;
         labEmail.setText(usuario.getEmail());
         labSenha.setText(usuario.getSenha());
-        labIdade.setText(String.valueOf(usuario.getIdade()));
+        labNome.setText(usuario.getNome());
     }
     
-    public Principal(String email, String senha, int idade) {
-        initComponents();
-        setResizable(false);
-        setLocationRelativeTo(this);
-        this.email = email;
-        this.senha = senha;
-        this.idade = idade;
-        labEmail.setText(email);
-        labSenha.setText(senha);
-        labIdade.setText(String.valueOf(idade));
-    }
+    
 
     /**
      * This method is called from within the constructor to initialize the form.
@@ -56,7 +46,7 @@ public class Principal extends javax.swing.JFrame {
         jPanel2 = new javax.swing.JPanel();
         labSenha = new javax.swing.JLabel();
         jPanel3 = new javax.swing.JPanel();
-        labIdade = new javax.swing.JLabel();
+        labNome = new javax.swing.JLabel();
         jPanel4 = new javax.swing.JPanel();
         labEmail = new javax.swing.JLabel();
 
@@ -91,8 +81,8 @@ public class Principal extends javax.swing.JFrame {
 
         jPanel3.setBackground(new java.awt.Color(102, 102, 102));
 
-        labIdade.setFont(new java.awt.Font("Segoe UI", 1, 24)); // NOI18N
-        labIdade.setForeground(new java.awt.Color(255, 255, 255));
+        labNome.setFont(new java.awt.Font("Segoe UI", 1, 24)); // NOI18N
+        labNome.setForeground(new java.awt.Color(255, 255, 255));
 
         javax.swing.GroupLayout jPanel3Layout = new javax.swing.GroupLayout(jPanel3);
         jPanel3.setLayout(jPanel3Layout);
@@ -100,14 +90,14 @@ public class Principal extends javax.swing.JFrame {
             jPanel3Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
             .addGroup(javax.swing.GroupLayout.Alignment.TRAILING, jPanel3Layout.createSequentialGroup()
                 .addContainerGap()
-                .addComponent(labIdade, javax.swing.GroupLayout.DEFAULT_SIZE, 368, Short.MAX_VALUE)
+                .addComponent(labNome, javax.swing.GroupLayout.DEFAULT_SIZE, 368, Short.MAX_VALUE)
                 .addContainerGap())
         );
         jPanel3Layout.setVerticalGroup(
             jPanel3Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
             .addGroup(javax.swing.GroupLayout.Alignment.TRAILING, jPanel3Layout.createSequentialGroup()
                 .addContainerGap()
-                .addComponent(labIdade, javax.swing.GroupLayout.DEFAULT_SIZE, 48, Short.MAX_VALUE)
+                .addComponent(labNome, javax.swing.GroupLayout.DEFAULT_SIZE, 48, Short.MAX_VALUE)
                 .addContainerGap())
         );
 
@@ -182,7 +172,7 @@ public class Principal extends javax.swing.JFrame {
     private javax.swing.JPanel jPanel3;
     private javax.swing.JPanel jPanel4;
     private javax.swing.JLabel labEmail;
-    private javax.swing.JLabel labIdade;
+    private javax.swing.JLabel labNome;
     private javax.swing.JLabel labSenha;
     // End of variables declaration//GEN-END:variables
 }
